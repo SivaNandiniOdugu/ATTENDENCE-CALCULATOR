@@ -1,0 +1,139 @@
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display:flexbox;
+    align-items: center;
+}
+h2{
+    font-size:2rem;
+    font-weight: bold;
+    color: rgb(9, 9, 9);
+
+}
+.dropdown{
+    display: inline-block;
+}
+.dropdown button{
+
+color: white;
+border:none;
+font-size: 1rem;
+background-color: rgb(0, 0, 0) ;
+padding: 10px;
+font-weight:bold;
+text-align: center;
+border-radius: 2px;
+}
+.dropdown a{
+
+display: block;
+text-decoration: none;
+color: black;
+text-align: center;
+padding: 8px 12px;
+}
+.dropdown .content{
+border:none;
+position: absolute;
+background-color: rgb(255, 255, 255);
+min-width: 200px;
+box-shadow:2px 2px 7px rgb(34, 34, 34);
+display:none;
+}
+.dropdown:hover .content{
+    display:block;
+}
+
+button:hover{
+  background-color: hsl(0, 0%, 38%);    
+}
+.content a:hover{
+  background-color: hsl(0, 0%, 80%);    
+}
+#TotalAttendedcls{
+ 
+   border: 1px solid;
+   padding: 5px;
+   margin-top:20px;
+   margin-right:8px;
+   border-radius: 2px;
+   min-width: 190px;
+   text-align: center;
+ 
+   
+}
+#TotalCondectedcls{
+
+   border: 1px solid;
+   padding: 5px;
+   margin-top:20px;
+margin-right:8px;
+   border-radius: 2px;
+   min-width: 200px;
+   text-align: center;
+ 
+   
+}
+#totalclasses{
+
+   border: 1px solid;
+   padding: 5px;
+   margin-top:20px;
+   border-radius: 2px;
+   min-width: 200px;
+   text-align: center;
+ margin-right:8px;
+   
+}
+
+
+
+.calculate{
+    margin-top:20px;
+    width:190px;
+    height:30px;
+    font-size:1rem;
+    border-radius:2px;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    border:none;
+    background-color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+.calculate:hover{
+  background-color: hsl(0, 0%, 38%);    
+}
+.MustAtt{
+    display: none;
+ margin-top: 20px;
+    font-weight: bold;
+}
+.bunckdays{
+    display: none;
+    margin-top: 20px;
+    font-weight: bold; 
+   
+}
+
+.currentAttendence{
+    display: none;
+    margin-top: 20px;
+    font-weight: bold; 
+}
+
+.AFTERbunk_Attendence{
+    display: none;
+    margin-top: 20px;
+    font-weight: bold; 
+}
+.calc{
+    display:flexbox;
+    align-items: center;
+    text-align: center;
+    width: 500px;
+    height: 100vh;
+    padding: 20px;
+    background:linear-gradient(190deg,rgba(255, 255, 255, 0.799),rgb(187, 0, 255));
+}

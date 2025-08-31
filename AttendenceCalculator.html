@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="AC.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttendanceCalculator</title>
+    
+</head>
+<div class="calc">
+
+<h2>ATTENDANCE CALCULATOR</h2>
+
+<div class="dropdown">
+    <button id="RequiredAtt" >REQUIRED ATTENDENCE</button>
+    
+    <div class="content">
+    <a href="#"  onclick="selectedRequired(65)">65%</a>
+    <a href="#"  onclick="selectedRequired(70)">70%</a>
+    <a href="#"  onclick="selectedRequired(75)">75%</a>
+    <a href="#"  onclick="selectedRequired(80)">80%</a>
+    <a href="#"  onclick="selectedRequired(85)">85%</a>
+    <a href="#"  onclick="selectedRequired(90)">90%</a>
+    <a href="#"  onclick="selectedRequired(95)">95%</a>
+
+    </div>
+</div>
+<div>
+<input type="number" id="TotalAttendedcls" name="TotalAttendedcls" placeholder="Enter No of classes Attended">
+
+<input type="number"id="TotalCondectedcls" placeholder="Enter No of classes Condected">
+ 
+<input type="number"id="totalclasses" placeholder="Enter Total classes">
+
+</div>
+
+
+
+<div><button id="calcResult" class="calculate" onclick="calc()">Calcutate Attendance</button>
+</div>
+<div id="MustAtt" class="MustAtt">Must Attend</div>
+<div id="bdresult" class="bunckdays">BUNK DAYS</div>
+<div id="currentresult"class="currentAttendence">CURRENT ATTENDANCE</div>
+<div id="afterbunkresult" class="AFTERbunk_Attendence">THEN ATTENDANCE</div>
+
+</div>
+<body>
+<script src="AC.js"></script>
+</body>
+</html>
